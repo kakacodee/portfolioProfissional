@@ -3,103 +3,329 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Kauã Santos — Desenvolvedor Backend especializado em Java, Spring Boot, Python e bancos de dados relacionais.">
+    <title>Kauã Santos | Software Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
-    <title>Kauã Santos</title>
 </head>
 <body>
-    <nav class="topo">
-        <ul class="menu">
-            <li class="menuli"><a href="#Home">Home</a></li>
-            <li class="menuli"><a href="#Cards2">Habilidades</a></li>
-            <li class="menuli"><a href="#Sobre">Sobre Mim</a></li>
-            <li class="menuli"><a href="#Projetos">Projetos</a></li>
-            <li class="menuli"><a href="#Contato">Contatos</a></li>
-            <li class="menuli"><a href="imgs/Kaua_Souza_Curriculo (1) (1).pdf" download>Curriculum Vitae</a></li>
-        </ul>
-    </nav>
-    <hr>
-    <section id="Home" class="home">
-        <h1 class="titulo">Kauã Santos</h1>
-        <h3 class="subtitulo">Junior Software Developer | JavaScript • C# • SQL | Seeking Internships</h3>
-        <p>Construo aplicações web com código limpo e foco em resultado.</p>
-        <a class="projb" href="#Projetos">Ver projetos</a>
-        <a class="contb" href="#Contato">Entrar em contato</a>
-    </section>
-    <hr id="Cards2">
-    <br>
-    <section id="Cards" class="cards">
-        <h3  class="techtitulo">Habilidades:</h3>
-    <div class="card">
-        <img class="icon" src="imgs/c-sharp.png" alt="">
-        <h5 class="cardtitle">C#</h5>
-    </div>
-    <div class="card">
-        <img class="icon" src="imgs/html.png" alt="">
-        <h5 class="cardtitle">HTML</h5>
-    </div>
-    <div class="card">
-        <img class="icon" src="imgs/java.png" alt="">
-        <h5 class="cardtitle">Java</h5>
-    </div>
-    <div class="card">
-        <img class="icon" src="imgs/js.png" alt="">
-        <h5 class="cardtitle">JavaScript</h5>
-    </div>
-    <div class="card">
-        <img class="icon" src="imgs/php.png" alt="">
-        <h5 class="cardtitle">PHP</h5>
-    </div>
-    <div class="card">
-        <img class="icon" src="imgs/programing.png" alt="">
-        <h5 class="cardtitle">MySQL</h5>
-    </div>
-    <div class="card">
-        <img class="icon" src="imgs/social.png" alt="">
-        <h5 class="cardtitle">Git Bash</h5>
-    </div>
-    <div class="card">
-        <img class="icon" src="imgs/text.png" alt="">
-        <h5 class="cardtitle">Css</h5>
-    </div>
-</section>
-<hr>
-<section id="Sobre" class="sobre">
-    <h3 class="Sobremim">Sobre Mim:</h3>
-    <ul class="itens">
-    <li class="itensli"><p class="itenslitxt">Formação: Técnico em Desenvolvimento de Sistemas na ETEC</p></li>
-    <li class="itensli"><p class="itenslitxt">Experiência prática com projetos reais</p></li>
-    <li class="itensli"><p class="itenslitxt">Interesse em backend, APIs e arquitetura</p></li>
-    <li class="itensli"><p class="itenslitxt">Em busca de estágio / júnior / freelas</p></li>
-    </ul>
-</section>
-<hr>
-<section id="Projetos" class="projetos">
-<h1 class="Nome">Projeto:</h1>
-<div class="slideshow-wrapper">
-    <button class="slide-btn prev" aria-label="Anterior">&#10094;</button>
-    <div class="slideshow">
-        <div class="slide"><video src="video/outletnerd.mp4" controls></video></div>
-        <div class="slide"><video src="video/4TECHNE.mp4" controls></video></div>
-    </div>
-    <button class="slide-btn next" aria-label="Próximo">&#10095;</button>
-</div>
-<div class="slide-links">
-    <a href="https://github.com/GustavoNascimento27/outletnerd.git" class="slide-link" style="display:none">Link do projeto</a>
-    <a href="https://kakacodee.github.io/4Techne/" class="slide-link" style="display:none">Link do projeto</a>
-</div>
-<img class="imgproj" src="" alt="">
-<h5 class="Desc"></h5>
-</section>
-<section id="Contato" class="Contato">
-    <h3 class="ctntext">Contatos:</h3>
-    <ul class="ctn">
-        <li><a href="https://mail.google.com/mail/?view=cm&fs=1&to=kauasouza.santos04@gmail.com">E-mail</a></li>
-        <li><a href="https://github.com/kakacodee">Github</a></li>
-        <li><a href="https://www.linkedin.com/in/kau%C3%A3-santos-173a27285/">LinkedIn</a></li>
-    </ul>
-</section>
-<hr>
-<footer>Kauã Santos &COPY;</footer>
+    <header class="topo">
+        <div class="nav-container">
+            <a href="#Home" class="logo">kaua<span>.dev</span></a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav id="nav-menu">
+                <ul class="menu">
+                    <li><a href="#Home" class="nav-link active">Home</a></li>
+                    <li><a href="#Sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#Habilidades" class="nav-link">Stack</a></li>
+                    <li><a href="#Projetos" class="nav-link">Projetos</a></li>
+                    <li><a href="#Contato" class="nav-link">Contato</a></li>
+                    <li>
+                        <a href="imgs/Kaua_Souza_Curriculo (1) (1).pdf" download class="btn-cv">
+                            Currículo ↓
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section id="Home" class="home">
+            <div class="container hero-content">
+                <span class="status-badge">
+                    <span class="dot"></span>
+                    Backend & Sistemas • Java • Spring Boot • Python
+                </span>
+                <h1 class="titulo">Kauã Santos</h1>
+                <p class="subtitulo">
+                    Desenvolvedor de Software com foco em arquitetura backend, APIs REST e automação de sistemas críticos.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#Projetos">Ver projetos</a>
+                    <a class="btn btn-secondary" href="#Contato">Entrar em contato</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/kakacodee" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <span>•</span>
+                    <a href="https://www.linkedin.com/in/kau%C3%A3-santos-173a27285/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <span>•</span>
+                    <a href="mailto:kauasouza.santos04@gmail.com">kauasouza.santos04@gmail.com</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE MIM -->
+        <section id="Sobre" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">01. Perfil</span>
+                    <h2>Sobre Mim</h2>
+                </div>
+
+                <div class="sobre-grid">
+                    <div class="sobre-texto">
+                        <p>
+                            Sou desenvolvedor com base técnica em <strong>Desenvolvimento de Sistemas (ETEC)</strong> e graduando em <strong>Ciência e Tecnologia na UFABC</strong>.
+                        </p>
+                        <p>
+                            Atualmente atuo na sustentação N3 de sistemas críticos do ecossistema <strong>iFood / 3sCheckout</strong> (via E-Deploy), onde desenvolvo scripts e ferramentas de automação em <strong>Python</strong> e <strong>SQL</strong> para diagnóstico de falhas, análise de logs e redução de tempo de resolução de incidentes (MTTR).
+                        </p>
+                        <p>
+                            Em paralelo, construo aplicações escaláveis no ecossistema <strong>Java (Spring Boot)</strong>, aplicando arquitetura em camadas, APIs REST, integração com bancos relacionais e autenticação.
+                        </p>
+                    </div>
+
+                    <div class="sobre-cards">
+                        <div class="info-card">
+                            <span class="info-label">Atuação Atual</span>
+                            <strong>Analista de Suporte N3 Jr & Dev Backend</strong>
+                            <p>Ecossistema iFood / 3sCheckout • Automação Python & SQL</p>
+                        </div>
+                        <div class="info-card">
+                            <span class="info-label">Formação Acadêmica</span>
+                            <strong>Bacharelado em Ciência e Tecnologia</strong>
+                            <p>UFABC (2026 – 2030) • Técnico em Dev. de Sistemas (ETEC)</p>
+                        </div>
+                        <div class="info-card">
+                            <span class="info-label">Certificações</span>
+                            <strong>AWS Cloud Practitioner & Cisco</strong>
+                            <p>AWS Cloud Quest • IT Customer Support Basics</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HABILIDADES -->
+        <section id="Habilidades" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">02. Tecnologias</span>
+                    <h2>Tech Stack</h2>
+                </div>
+
+                <div class="stack-groups">
+                    <div class="stack-group">
+                        <h3>Backend & Linguagens</h3>
+                        <div class="cards">
+                            <div class="card">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java">
+                                <span>Java</span>
+                            </div>
+                            <div class="card">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Boot">
+                                <span>Spring Boot</span>
+                            </div>
+                            <div class="card">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python">
+                                <span>Python</span>
+                            </div>
+                            <div class="card">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="C#">
+                                <span>C#</span>
+                            </div>
+                            <div class="card">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP">
+                                <span>PHP</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stack-group">
+                        <h3>Banco de Dados & Cloud</h3>
+                        <div class="cards">
+                            <div class="card">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL">
+                                <span>MySQL</span>
+                            </div>
+                            <div class="card">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" alt="SQLite">
+                                <span>SQLite</span>
+                            </div>
+                            <div class="card">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS">
+                                <span>AWS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stack-group">
+                        <h3>Frontend & Ferramentas</h3>
+                        <div class="cards">
+                            <div class="card">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5">
+                                <span>HTML5</span>
+                            </div>
+                            <div class="card">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3">
+                                <span>CSS3</span>
+                            </div>
+                            <div class="card">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript">
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="card">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git">
+                                <span>Git</span>
+                            </div>
+                            <div class="card">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" alt="IntelliJ IDEA">
+                                <span>IntelliJ IDEA</span>
+                            </div>
+                            <div class="card">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma">
+                                <span>Figma</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJETOS -->
+        <section id="Projetos" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">03. Portfólio</span>
+                    <h2>Projetos em Destaque</h2>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Projeto 1: ERP Java/Spring -->
+                    <article class="project-card featured">
+                        <div class="project-preview code-preview">
+                            <div class="terminal-bar">
+                                <span></span><span></span><span></span>
+                                <small>EnterpriseResourceApplication.java</small>
+                            </div>
+                            <pre><code>@RestController
+@RequestMapping("/api/v1/gestao")
+public class CorporativoController {
+
+    @GetMapping("/status")
+    public ResponseEntity&lt;SystemHealth&gt; status() {
+        return ResponseEntity.ok(service.checkModules());
+    }
+}</code></pre>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-top">
+                                <span class="project-badge">Em andamento</span>
+                                <h3>Sistema de Gerenciamento Corporativo</h3>
+                            </div>
+                            <p>
+                                Sistema de gestão empresarial desenvolvido com arquitetura em camadas, APIs RESTful, controle de fluxo operacional e persistência em banco de dados relacional.
+                            </p>
+                            <div class="project-tags">
+                                <span>Java</span>
+                                <span>Spring Boot</span>
+                                <span>REST API</span>
+                                <span>SQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/kakacodee" target="_blank" rel="noopener noreferrer" class="btn-link">
+                                    Ver no GitHub →
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Projeto 2: 4Techne -->
+                    <article class="project-card">
+                        <div class="project-preview">
+                            <video src="video/4TECHNE.mp4" controls muted loop playsinline preload="metadata"></video>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-top">
+                                <span class="project-badge neutral">Web Institucional</span>
+                                <h3>4Techne</h3>
+                            </div>
+                            <p>
+                                Plataforma institucional responsiva desenvolvida durante a formação técnica na ETEC, com foco em identidade visual moderna e experiência de navegação.
+                            </p>
+                            <div class="project-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>UI Design</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://kakacodee.github.io/4Techne/" target="_blank" rel="noopener noreferrer" class="btn-link">
+                                    Acessar projeto →
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Projeto 3: Outlet Nerd -->
+                    <article class="project-card">
+                        <div class="project-preview">
+                            <video src="video/outletnerd.mp4" controls muted loop playsinline preload="metadata"></video>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-top">
+                                <span class="project-badge neutral">Full Stack</span>
+                                <h3>Outlet Nerd</h3>
+                            </div>
+                            <p>
+                                Aplicação de e-commerce com catálogo dinâmico de produtos, carrinho de compras e integração com banco de dados relacional.
+                            </p>
+                            <div class="project-tags">
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                                <span>JavaScript</span>
+                                <span>HTML/CSS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/GustavoNascimento27/outletnerd.git" target="_blank" rel="noopener noreferrer" class="btn-link">
+                                    Repositório GitHub →
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section id="Contato" class="section section-alt">
+            <div class="container contact-box">
+                <span class="section-tag">04. Contato</span>
+                <h2>Vamos conversar?</h2>
+                <p>
+                    Estou aberto a oportunidades como Desenvolvedor Júnior (Java / Python), projetos freelance e conexões na área de engenharia de software.
+                </p>
+
+                <div class="contact-actions">
+                    <a href="mailto:kauasouza.santos04@gmail.com" class="btn btn-primary">
+                        Enviar E-mail
+                    </a>
+                    <button type="button" id="copy-email" class="btn btn-secondary" data-email="kauasouza.santos04@gmail.com">
+                        Copiar E-mail
+                    </button>
+                </div>
+
+                <div class="ctn">
+                    <a href="https://github.com/kakacodee" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/kau%C3%A3-santos-173a27285/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="imgs/Kaua_Souza_Curriculo (1) (1).pdf" download>Download CV</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Kauã Santos. Desenvolvido com código limpo.</p>
+        </div>
+    </footer>
 </body>
 </html>
